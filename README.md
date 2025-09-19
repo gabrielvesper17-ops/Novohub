@@ -1,0 +1,2 @@
+# Novohub
+Investment app
